@@ -1,0 +1,9 @@
+{
+  "name": "ai-content-repurposer",
+  "version": "1.0.0",
+  "description": "One idea in, a post for every platform out. Mctaba Whiteboard, Day 98.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

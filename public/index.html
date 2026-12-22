@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Content Repurposer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>One idea. Five posts.</h1>
+      <p>Type what you want to say once. Get a post written for each platform.</p>
+    </header>
+
+    <form id="form">
+      <label for="idea">Your idea</label>
+      <textarea id="idea" rows="5" placeholder="e.g. Our bakery in Ruaka now takes Christmas cake orders on WhatsApp. Red velvet 1 kg is KES 2,800. Last order day is 22 December."></textarea>
+
+      <label for="tone">Tone</label>
+      <select id="tone">
+        <option>friendly</option>
+        <option>professional</option>
+        <option>funny</option>
+        <option>urgent</option>
+      </select>
+
+      <fieldset>
+        <legend>Platforms</legend>
+        <label><input type="checkbox" name="platform" value="instagram" checked> Instagram</label>
+        <label><input type="checkbox" name="platform" value="linkedin" checked> LinkedIn</label>
+        <label><input type="checkbox" name="platform" value="x" checked> X</label>
+        <label><input type="checkbox" name="platform" value="tiktok" checked> TikTok</label>
+        <label><input type="checkbox" name="platform" value="whatsapp" checked> WhatsApp Status</label>
+      </fieldset>
+
+      <button type="submit" id="go">Repurpose it</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section id="results"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
